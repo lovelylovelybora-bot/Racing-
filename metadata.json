@@ -1,0 +1,6 @@
+{
+  "name": "Formula Rush 3D",
+  "description": "High-speed 3D arcade Formula racing game through oncoming traffic with golden unstoppable boost pickups, dynamic cameras, and procedural Web Audio sound.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
